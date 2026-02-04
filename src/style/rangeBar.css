@@ -1,0 +1,15 @@
+.rangebar-rounded {
+  border-radius: 0.25rem !important;
+}
+
+@media (min-width: 768px) {
+  .rangebar-rounded {
+    border-radius: 0.5rem !important;
+  }
+}
+
+@media (min-width: 998px) {
+  .rangebar-rounded {
+    border-radius: 50rem !important;
+  }
+}

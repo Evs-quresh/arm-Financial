@@ -1,0 +1,202 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.active {
+  background-color: #47e696;
+}
+
+.unactive:hover {
+  background-color: #3636361e;
+}
+
+.fs14px {
+  font-size: 14px;
+}
+
+.change-down-icon-white {
+  --bs-form-select-bg-img: url("./assets/whiteDownIcon.svg") !important;
+  background-image: var(--bs-form-select-bg-img) !important;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.fs12px {
+  font-size: 12px !important;
+}
+
+.fs13px {
+  font-size: 13px !important;
+}
+
+.selected-card {
+  background-color: #edf8f3;
+}
+
+.selected-funding-card {
+  background-color: #dcefe4;
+  border: 1px solid #1bbb6b;
+}
+
+.someone-new-search:hover {
+  border: 1px solid #1bbb6b !important;
+}
+
+.someone-new-toggle-options-width-control {
+  width: 100%;
+}
+
+.transfer-method-card,
+.payment-method-card {
+  width: 100%;
+}
+
+.intl-rev-h {
+  height: 200px;
+}
+
+.sidebar {
+  display: none;
+}
+.sidebar-button-small-screen {
+  display: block;
+}
+
+.factor-impacting-pie-chart {
+  width: 50%;
+}
+
+.navbar-name-section {
+  width: 100%;
+}
+
+.how-it-work-section {
+  width: 100%;
+}
+
+.quick-action-card {
+  min-width: 250px !important;
+  height: 76px !important;
+}
+
+.card-summary-h {
+  height: 300px;
+}
+
+.hover-temp:hover {
+  background-color: #f9fafb;
+}
+
+.taginput:focus-visible {
+  outline: none !important;
+}
+
+.tag-input-div:focus-within {
+  border-color: #1677ff !important;
+  box-shadow: 0 0 0 2px rgba(5, 145, 255, 0.1) !important;
+}
+
+.invoice-created-info-div {
+  width: 100%;
+  background-color: #f9f9f9;
+}
+
+.footer-text {
+  font-size: 13px;
+}
+
+.tag-box-width-control {
+  width: 100%;
+  background-color: #f9f9f9;
+}
+
+@media (min-width: 768px) {
+  .transfer-method-card,
+  .payment-method-card {
+    width: 49%;
+  }
+
+  .intl-rev-h {
+    height: 150px;
+  }
+  .sidebar {
+    display: block;
+  }
+
+  .sidebar-button-small-screen {
+    display: none;
+  }
+
+  .navbar-name-section {
+    width: auto;
+  }
+
+  .quick-action-card {
+    width: 250px;
+  }
+
+  .card-summary-h {
+    height: 200px;
+  }
+  .footer-text {
+    font-size: 15px;
+  }
+
+  .tag-box-width-control {
+    width: 65%;
+  }
+
+  .someone-new-toggle-options-width-control {
+    width: 60%;
+  }
+  .factor-impacting-pie-chart {
+    width: 30%;
+  }
+}
+
+@media (min-width: 998px) {
+  .how-it-work-section {
+    width: 50% !important;
+  }
+
+  .invoice-created-info-div {
+    width: 60%;
+  }
+}
